@@ -1,0 +1,15 @@
+item,required,location_or_url,title,duration_or_as_of,timestamp_index,access_checked,frozen_or_commit_id,notes
+Research evolution,N/A,,,,,,,Private Editions A and B only
+Repository,yes,,,,,,,Link accessible to instructional team
+Visible executed output,yes,,,,,,,Link to frozen capstone result
+Decision memo,yes,,,,,,,docs/decision-memo.md
+Validation and AI use,yes,,,,,,,docs/validation-and-ai-use.md including GitHub lock
+Video 1,yes,,,,,,,YouTube max 6:00
+Transcript Video 1,yes,,,,,,,Corrected GitHub transcript
+Video 2,yes,,,,,,,YouTube max 10:00
+Transcript Video 2,yes,,,,,,,Corrected GitHub transcript
+Video 3,yes,,,,,,,YouTube max 8:00 and opens with app running live
+Transcript Video 3,yes,,,,,,,Corrected GitHub transcript
+Optional deployed output,no,,,,,,,Use Brightspace instructions if supplied
+Launch-post draft,yes,,,,,,,docs/launch-post.md
+AI-component pointer,yes,,,,,,,Link to source file and function with validation evidence link
