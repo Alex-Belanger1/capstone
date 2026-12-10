@@ -18,6 +18,8 @@ py -3.10 -m venv .venv
 
 Open the local URL shown by Streamlit. The October replay opens first and should show a **$11.85** base valuation. Select **November 16 · post-Q3 → Five-year model** for the main decision. At the default **3.15%** take rate, the 4.50× committee case shows a **$53.27** exit price, **16.0%** annualized return, and **1.13%** maximum position. The app shows both the conditional stock recommendation and the decision to defer approval of the system for allocations. [October output](output/october-replay.md) · [November output](output/post-q3.md)
 
+Both replays show the calculated exposure cap and a usable weight rounded down to 0.01 percentage point. For the lower **2.90%** take rate in the November replay, the calculated cap is about **1.125776%** and the usable weight is **1.12%**. [Recorded test and display correction](docs/validation-and-ai-use.md)
+
 Open **AI evidence** to see the saved Purdue **Qualify** review, including the original response and analyst's reasoning. The saved review, earnings, and valuation work offline after installing dependencies. A new live AI review uses a Purdue credential. [Purdue setup](docs/purdue-setup.md)
 
 ## Inputs and reuse

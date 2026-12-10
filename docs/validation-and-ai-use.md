@@ -9,14 +9,16 @@ The only changed input was HELOC Connect gross take rate, from **3.15% to 2.90%*
 | Output | 3.15% baseline | Prediction at 2.90% | Observed at 2.90% |
 | --- | ---: | ---: | ---: |
 | Five-year annualized stock return | 16.0% | About 13% | 14.7% |
-| Maximum portfolio allocation | 1.13% | About 1.00% | 1.13% |
+| Maximum portfolio allocation as originally displayed | 1.13% | About 1.00% | 1.13% |
 | Investment decision | Consider initiation after evidence review | Consider initiation with smaller maximum weight | Consider initiation after evidence review |
 
 The reported return fell by about **1.3 percentage points**, compared with the predicted three points. The independent arithmetic check showed exit revenue falling from **$2,928.54M to $2,766.31M** and the exit price from **$53.27 to $50.32**. The change applies to one product's take rate. HELOC Connect still contributes about **77.4%** of year-five base-case volume. Volume compounds at the same rates in both runs. The fixed take-rate cut applies to each year's volume once, so it changes exit revenue without compounding as an additional annual volume loss. The annualized return converts the exit-to-entry price ratio into a five-year rate using the fifth root.
 
-The downside present value fell from **$2.9253 to $2.8333 per share**. Under the same 1% portfolio loss budget the exact maximum weight fell from **1.1304% to 1.1258%**. Both weights round to 1.13% in the app. The prediction captured the direction of the sizing effect but overestimated its magnitude.
+The downside present value fell from **$2.9253 to $2.8333 per share**. Under the same 1% portfolio loss budget the exact maximum weight fell from **1.1304% to 1.1258%**. The original app rounded both weights to 1.13%. The prediction captured the direction of the sizing effect but overestimated its magnitude.
 
 The investment decision matched the prediction. At 2.90%, annualized return was above 10% and the margin-of-safety entry ceiling was **$28.12**, above the replay price of $25.36. The model still supports considering initiation after evidence review.
+
+**Display correction after the run.** At the lower take rate, a holding at the originally displayed 1.13% would imply a 1.00375% portfolio loss. Both replays now show the calculated cap and a usable weight rounded down in 0.01-percentage-point increments. The usable weight is **1.13% at 3.15%** and **1.12% at 2.90%**. The correction affects the displayed trade increment. The original prediction, valuation and exact sizing calculation remain the evidence for the locked test.
 
 ## Purdue evidence review
 

@@ -20,7 +20,7 @@ The product mix matters because Figure reported a **3.4% gross take rate** on HE
 
 ## What the test changed
 
-Before running the take-rate test, I committed my prediction to GitHub. I expected a drop in HELOC Connect's gross take rate from **3.15% to 2.90%** to reduce the modeled annualized return from **16.0% to about 13.0%**. It fell to **14.7%**. The downside value also fell slightly, although the position limit rounded to **1.13%** in both cases. The committee's decision held. I was right about the direction and overestimated the effect because the change affects the revenue earned on each dollar of Connect volume while the volume path stays fixed. [Prediction commit](https://github.com/Alex-Belanger1/capstone/commit/c4c9945ab4f0af90c1ac6d6228025707a864e27e) · [Test results](validation-and-ai-use.md)
+Before running the take-rate test, I committed my prediction to GitHub. I expected a drop in HELOC Connect's gross take rate from **3.15% to 2.90%** to reduce the modeled annualized return from **16.0% to about 13.0%**. It fell to **14.7%**. The downside value also fell slightly. The original display rounded both position limits to **1.13%**. The app now rounds usable weights down, which gives **1.12%** at the lower take rate. The committee's decision held. I was right about the direction and overestimated the effect because the change affects the revenue earned on each dollar of Connect volume while the volume path stays fixed. [Prediction commit](https://github.com/Alex-Belanger1/capstone/commit/c4c9945ab4f0af90c1ac6d6228025707a864e27e) · [Test results](validation-and-ai-use.md)
 
 ## Where I landed
 

@@ -39,7 +39,8 @@ market_cap, issuer_cap, loss, maximum = st.columns(4)
 market_cap.metric("Equity market cap", f"${screen.market_cap_millions / 1000:.2f}B")
 issuer_cap.metric("Single-issuer cap", f"{screen.issuer_weight_cap:.2%}")
 loss.metric("Downside loss at issuer cap", f"{screen.downside_at_issuer_cap:.2%}")
-maximum.metric("Maximum weight under risk limits", f"{screen.maximum_weight:.2%}")
+maximum.metric("Maximum usable weight", f"{screen.usable_weight:.2%}")
+st.caption(f"Calculated cap: {screen.maximum_weight:.6%}. Usable weights round down in 0.01-percentage-point increments.")
 st.caption(
     f"Approximate equity market cap uses {valuation.basic_shares_millions:.3f} million basic "
     f"shares as of {valuation.share_count_as_of:%B %d, %Y}. The downside loss assumes the "

@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 from datetime import date
+from decimal import Decimal, ROUND_DOWN
 from math import isfinite
 
 from figr_integrated_model import BRIDGE, project, value_dcf
@@ -42,6 +43,11 @@ class PortfolioScreen:
     maximum_entry_price_by_valuation: float
     margin_passes: bool
     replay_action: str
+
+    @property
+    def usable_weight(self) -> float:
+        """Round the model cap down to a 0.01-percentage-point trade increment."""
+        return float(Decimal(str(self.maximum_weight)).quantize(Decimal("0.0001"), rounding=ROUND_DOWN))
 
 
 def screen_position(valuation: Valuation) -> PortfolioScreen:

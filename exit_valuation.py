@@ -83,8 +83,10 @@ def render_exit_valuation(rows, *, connect_gross_take):
     st.write(f"**{action}.** The base case needs a {base['required_multiple']:.2f}× exit multiple to earn "
              f"10% annually and {base['required_multiple'] / .90:.2f}× to clear both entry hurdles at the replay price. "
              f"Its 10% margin-of-safety entry ceiling is ${screen.maximum_entry_price_by_valuation:.2f}. "
-             f"The {screen.issuer_weight_cap:.0%} issuer cap and 1% portfolio loss budget limit a qualifying holding "
-             f"to {screen.maximum_weight:.2%}. System approval requires separate review.")
+             "System approval requires separate review.")
+    st.metric("Maximum usable position under risk limits", f"{screen.usable_weight:.2%}")
+    st.caption(f"Calculated cap: {screen.maximum_weight:.6%}. The {screen.issuer_weight_cap:.0%} issuer cap and "
+               "1% portfolio loss budget apply. Usable weights round down in 0.01-percentage-point increments.")
     with st.expander("Exit multiple, dilution and cash conversion assumptions"):
         st.write("Q3 gross take of $227.3m reconciles to $287.122m of GAAP net revenue with a $59.822m residual. "
                  "The model holds that residual at $239.288m annually. It includes servicing, interest and valuation items. "
