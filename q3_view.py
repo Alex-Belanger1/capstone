@@ -25,8 +25,10 @@ def render_q3():
     st.header("Five-year volume and exit valuation")
     maturity = st.select_slider("Year-five volume growth (%)", [5.0, 7.5, 10.0], value=7.5)
     weight = st.slider("Weight on observed HELOC log growth (%)", 0, 100, 50, 5)
-    connect_rate = st.number_input("HELOC Connect gross take rate (%)", min_value=2.90,
-                                   max_value=3.40, value=3.15, step=0.05, format="%.2f") / 100
+    connect_percent = st.number_input("HELOC Connect gross take rate (%)", min_value=2.90,
+                                      max_value=3.40, value=3.15, step=0.05, format="%.2f")
+    # Match the input's hundredth-of-a-percent precision before checking bounds.
+    connect_rate = round(connect_percent / 100, 4)
     rows = build_forecast(maturity / 100, weight / 100, connect_gross_take=connect_rate)
     with st.expander("Starting volumes, fitted trends and forecast error"):
         st.write("Quarterly product volume at Q4 guidance midpoint ($ billions, estimated)", q4_anchor())
