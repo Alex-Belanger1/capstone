@@ -4,6 +4,7 @@ import json
 import os
 from datetime import datetime, timezone
 from hashlib import sha256
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -12,6 +13,7 @@ import streamlit as st
 
 API = "https://genai.rcac.purdue.edu/api/chat/completions"
 MODELS_API = "https://genai.rcac.purdue.edu/api/models"
+REVIEW_PATH = Path(__file__).with_name("docs") / "purdue-evidence-review.json"
 DECK = "https://investors.figure.com/static-files/0f18d691-6248-437d-bed0-67f1a5849ee5#page=8"
 RELEASE = "https://investors.figure.com/news-releases/news-release-details/figure-technology-solutions-reports-third-quarter-2026-results"
 # Analyst transcriptions of public quantitative evidence, available November 12.
@@ -111,14 +113,50 @@ def check_citations(raw):
     return ""
 
 
-def render():
-    """Return True only after the source check and an affirmative human review."""
+def load_recorded_review():
+    """Recheck the submitted human review against the current evidence cards."""
+    try:
+        record = json.loads(REVIEW_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not isinstance(record, dict):
+        return None
+    required = ("model", "interaction_date", "route", "analyst_review", "raw_response")
+    if any(not isinstance(record.get(key), str) or not record[key].strip() for key in required):
+        return None
+    if (
+        record.get("exact_prompt") != PROMPT
+        or record.get("analyst_disposition") not in ("Accept", "Qualify")
+        or check_citations(record["raw_response"])
+    ):
+        return None
+    return record
+
+
+def render(recorded_review):
+    """Show the saved review or collect a new session review."""
     st.subheader("Purdue review of the product-mix claim")
     st.caption("The committee's use of the product-profitability claim requires source checks and a documented analyst review.")
     with st.expander("Evidence and exact prompt"):
         st.code(PROMPT, language=None)
         st.markdown(f"[Product disclosure]({DECK}) · [Earnings release]({RELEASE})")
-    mode = st.radio("Review route", ["Purdue API", "Manual protocol after API failure"])
+    modes = ["Purdue API", "Manual protocol after API failure"]
+    if recorded_review is not None:
+        modes.insert(0, "Saved capstone review")
+    mode = st.radio("Review route", modes)
+    if mode == "Saved capstone review":
+        st.success(f"Saved disposition: {recorded_review['analyst_disposition']}. Citation check passed.")
+        st.text(f"{recorded_review['model']} · {recorded_review['interaction_date']} · {recorded_review['route']}")
+        if recorded_review.get("api_failure"):
+            st.text(recorded_review["api_failure"])
+        st.subheader("Analyst's recorded review")
+        st.text(recorded_review["analyst_review"])
+        with st.expander("Original Purdue response"):
+            st.code(recorded_review["raw_response"], language="json")
+        st.download_button("Download saved evidence record", json.dumps(recorded_review, indent=2),
+                           file_name=REVIEW_PATH.name, mime="application/json")
+        return True
+
     if mode == "Purdue API" and st.button("Check available Purdue models"):
         try:
             st.session_state["purdue_models"] = available_models()

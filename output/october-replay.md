@@ -13,4 +13,4 @@ October 16, 2026 regular-session close. Generated from the copied Project 1 valu
 
 **Development baseline decision:** Watch / do not initiate. The observed price fails the 10% margin-of-safety check. The 1.25% weight is the modeled sizing limit under the $10 billion market-cap rule and the 1% loss budget. Proposed initial holdings remain zero.
 
-The five-year base-case return and AI evidence checks are pending. This is a baseline run and contains no changed-input test evidence.
+See the [November replay](post-q3.md) for the five-year valuation and the [validation record](../docs/validation-and-ai-use.md) for the student-locked changed-input test and Purdue evidence review.

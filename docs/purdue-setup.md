@@ -1,5 +1,9 @@
 # Purdue evidence review
 
+For the recorded capstone result, open **November 16 · post-Q3 → AI evidence → Saved capstone review**. The app loads the submitted **Qualify** record and checks its citations. The saved review works offline after installing dependencies.
+
+## New review
+
 Create a key in GenAI Studio under **Settings → Account → API Keys**. Open a new PowerShell window and paste all four lines below. When PowerShell prompts for the key, paste it and press Enter. Input is hidden, and the key is available to the app for that session. [Purdue API instructions](https://docs.rcac.purdue.edu/services/genai/api/)
 
 ```powershell

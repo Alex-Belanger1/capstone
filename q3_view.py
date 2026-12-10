@@ -5,7 +5,7 @@ import streamlit as st
 
 from exit_valuation import render_exit_valuation
 from growth_forecast import build_forecast, growth_diagnostics, q4_anchor
-from purdue_evidence import render as render_purdue_review
+from purdue_evidence import load_recorded_review, render as render_purdue_review
 from q3_evidence import show_evidence
 
 
@@ -15,8 +15,9 @@ def render_q3():
     if section == "Earnings":
         show_evidence()
         return
+    recorded_review = load_recorded_review()
     if section == "AI evidence":
-        supported = render_purdue_review()
+        supported = render_purdue_review(recorded_review)
         st.session_state["q3_claim_reviewed"] = supported
         st.write("Product claim eligible for use with the recorded qualifications." if supported
                  else "Committee use of the product-profitability claim is deferred.")
@@ -52,7 +53,10 @@ def render_q3():
         } for row in rows for name, product in row["products"].items()], hide_index=True)
         st.write("Gross take rates start at management's near-term range midpoints. The HELOC Connect control applies the selected rate in each forecast year, including the downside scenario used for sizing.")
     render_exit_valuation(rows, connect_gross_take=connect_rate)
-    if st.session_state.get("q3_claim_reviewed", False):
-        st.info("Product evidence has a recorded review in this session. The committee must still evaluate the volume and multiple assumptions before using the valuation.")
+    if recorded_review is not None:
+        st.success(f"Product evidence review: {recorded_review['analyst_disposition']}. Open AI evidence for the recorded reasoning.")
+    elif st.session_state.get("q3_claim_reviewed", False):
+        st.success("Product evidence review completed in this session.")
     else:
-        st.info("System recommendation: defer decision use pending the Purdue evidence review and independent validation of growth and exit assumptions.")
+        st.warning("Product evidence review is pending.")
+    st.info("System recommendation: defer approval for allocation decisions pending independent support for growth, cash conversion and the exit premium.")

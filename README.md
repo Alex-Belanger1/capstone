@@ -1,6 +1,8 @@
 # FIGR Committee Screen
 
-Codex assisted with planning, implementation and verification. The student's analysis and committee decision are documented in the final memo when available. This project is for education and is not investment advice.
+I used Codex to help build and test the app, check calculations, and draft the project documents. I used Purdue GenAI Studio to challenge an assumption about Figure's product economics.
+
+I own the analysis and the decision. This project is for education and is not investment advice.
 
 The app evaluates FIGR for a hypothetical long-term equity committee with zero initial direct exposure. The sidebar offers the October 16 Project 1 replay and a November 16 post-earnings replay. The latter adds reported product economics, historical log-volume fits, a mix-weighted take rate, a five-year equity exit multiple and a Purdue evidence review.
 
@@ -14,7 +16,9 @@ py -3.10 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Open the local URL shown by Streamlit. Look for **Corporate valuation**, **Portfolio limits**, and **Entry checks**. See the [executed baseline](output/october-replay.md) for the recorded result.
+Open the local URL shown by Streamlit. The October replay opens first and should show a **$11.85** base valuation. Select **November 16 · post-Q3 → Five-year model** for the main decision. At the default **3.15%** take rate, the 4.50× committee case shows a **$53.27** exit price, **16.0%** annualized return, and **1.13%** maximum position. The app shows both the conditional stock recommendation and the decision to defer approval of the system for allocations. [October output](output/october-replay.md) · [November output](output/post-q3.md)
+
+Open **AI evidence** to see the saved Purdue **Qualify** review, including the original response and analyst's reasoning. The saved review, earnings, and valuation work offline after installing dependencies. A new live AI review uses a Purdue credential. [Purdue setup](docs/purdue-setup.md)
 
 ## Inputs and reuse
 
@@ -23,4 +27,4 @@ Open the local URL shown by Streamlit. Look for **Corporate valuation**, **Portf
 - The Streamlit screens adapt Project 2's mandate-screen layout, at baseline commit `bc15cdf3ca4dbf4ec009cdcdf8d31799c3b38b1e`. The FIGR decision uses the capstone mandate.
 - Valuation uses Project 1's provisional lender bridge. Downside means a modeled value per share under one scenario. Portfolio loss is the contribution of direct FIGR exposure with the rest of the portfolio held flat.
 
-For the updated analysis select **November 16 · post-Q3** and open **Five-year model**. Inspect the [post-Q3 results and assumptions](output/post-q3.md) and [peer review](output/peer-review.md). The earnings and model screens run offline. The live evidence step uses a Purdue account credential and requires your independent review. See the [Purdue setup](docs/purdue-setup.md). The formal student-locked test is pending.
+Read the [decision memo](docs/decision-memo.md), [peer review](output/peer-review.md), and [validation record](docs/validation-and-ai-use.md) for the analysis and the completed student-locked test. The [submission manifest](docs/submission-manifest.md) indexes the submitted evidence.
