@@ -10,11 +10,11 @@ The manifest indexes the app, analysis, and recorded evidence. The project code 
 | Decision memo | [decision-memo.md](https://github.com/Alex-Belanger1/capstone/blob/main/docs/decision-memo.md) | Attach this file in Brightspace. |
 | Validation and AI use | [validation-and-ai-use.md](https://github.com/Alex-Belanger1/capstone/blob/main/docs/validation-and-ai-use.md) · [Locked prediction](https://github.com/Alex-Belanger1/capstone/commit/c4c9945ab4f0af90c1ac6d6228025707a864e27e) | Attach the Markdown file in Brightspace. |
 | Video 1 | [Capstone Video 1](https://youtu.be/ayEJurhFHvY) | **5:59** · Unlisted. Building with AI and checking the Purdue output. |
-| Transcript Video 1 | [transcript-video-1.txt](https://github.com/Alex-Belanger1/capstone/blob/main/docs/transcript-video-1.txt) | Corrected transcript of the recording. |
+| Transcript Video 1 | [transcript-video-1.txt](https://github.com/Alex-Belanger1/capstone/blob/main/docs/transcript-video-1.txt) | Descript transcript. |
 | Video 2 | [Capstone Video 2](https://youtu.be/bUdd8WV-A5s) | **9:49** · Unlisted. Technical walkthrough and locked input test. |
-| Transcript Video 2 | [transcript-video-2.txt](https://github.com/Alex-Belanger1/capstone/blob/main/docs/transcript-video-2.txt) | Corrected transcript with the $25.36 entry price and exact sizing caps clarified. |
-| Video 3 | [Capstone Video 3, original upload](https://youtu.be/un7Kiy3BJYg) | **8:09** · Unlisted. A version at or below 8:00 is pending. |
-| Transcript Video 3 | [transcript-video-3.txt](https://github.com/Alex-Belanger1/capstone/blob/main/docs/transcript-video-3.txt) | Corrected transcript with timestamps for the original upload. Update the timestamps when the final version is available. |
+| Transcript Video 2 | [transcript-video-2.txt](https://github.com/Alex-Belanger1/capstone/blob/main/docs/transcript-video-2.txt) | Descript transcript. |
+| Video 3 | [Capstone Video 3](https://youtu.be/un7Kiy3BJYg) | **8:09** · Unlisted. Investment committee presentation. |
+| Transcript Video 3 | [transcript-video-3.txt](https://github.com/Alex-Belanger1/capstone/blob/main/docs/transcript-video-3.txt) | Descript transcript. |
 | Optional deployed output | — | Local run instructions are in the [README](https://github.com/Alex-Belanger1/capstone/blob/main/README.md). |
 | Launch-post draft | [launch-post.md](https://github.com/Alex-Belanger1/capstone/blob/main/docs/launch-post.md) | Attach this file in Brightspace. |
 | AI-component pointer | [`purdue_evidence.request_review`](https://github.com/Alex-Belanger1/capstone/blob/main/purdue_evidence.py#L73) · [Saved Purdue result](https://github.com/Alex-Belanger1/capstone/blob/main/docs/purdue-evidence-review.json) | API call and manual recovery record. The same module checks citations and loads the saved review. |
@@ -45,7 +45,7 @@ The manifest indexes the app, analysis, and recorded evidence. The project code 
 
 ## Final submission checks
 
-- [x] Verify that the original three uploads are Unlisted and accessible without signing in.
-- [ ] Confirm the final Video 3 link, runtime, captions, and timestamps.
-- [ ] Confirm the transcript links and frozen submission revision on GitHub.
+- [x] Verify that the three YouTube uploads are Unlisted and accessible without signing in.
+- [x] Record the video titles, durations, and evidence timestamps.
+- [x] Include the three transcript files and project revision in the GitHub package.
 - [ ] Attach the same written Markdown files in Brightspace and check the submission receipt.

@@ -1,29 +1,33 @@
-Capstone Video 1 — Building with AI and checking the evidence
-Alex Belanger
+**Meeting with Alex Belanger — December 10, 2026**
 
-Transcript edited for readability. Bracketed notes clarify a substantive point in the recording.
+**[00:00:00] Speaker:**
 
-[00:00:00]
-Codex helped me build and test the app, check calculations, and draft write-ups. I used Purdue GenAI Studio to help challenge my interpretation of Figure's data. The analysis and decisions are mine. This is an educational project, and nothing here is investment advice.
+Uh, Codex helped me build and test the app, uh, check calculations and draft, uh, write-ups. I use the, the Purdue Gen AI Studio to, uh, kind of help challenge my interpretation of, uh, Figure's data. Uh, but all the analysis and decision, decisions are mine. Uh, this is an educational project, uh, and nothing here is investment advice.
 
-In October, I had to decide whether I'd ask a committee that didn't hold a position in Figure to start a position. For Project 1, my base value was $11.85 per share, and the stock closed at $27.13. I put it on a watchlist and saved the October run so I could revisit the decision after earnings.
+So in October, uh, I had to decide whether, uh, I'd ask a committee, uh, that didn't hold a position in Figure, um, to start a position. And for project one, my base value was eleven eighty f- eleven dollars, eighty-five cents per share, uh, and the stock closed at twenty-seven thirteen. Uh, I put it on a watch list and saved the October run so I could revisit, uh, the decision after earnings.
 
-I'm going to switch over to November. I brought my Project 1 valuation into the portfolio screen I built for Project 2. That let me update the value per share and see what it meant for position size under the same rules. After earnings, I wanted to test faster growth. Marketplace volume was up 135%, including the Kiavi acquisition, while revenue rose 84% and the gross take rate fell from 5.2% to 3.9%.
+I'm gonna switch over to November here.
 
-I wanted to give the volume growth credit while leaving room for Figure to earn less on each dollar of it because of the shift toward a lower-margin, higher-volume product line, Figure Connect. It had lower take rates, but it was growing a lot, and they were projecting it to be a new flagship product in terms of volume growth.
+I brought my project one valuation into this kind of portfolio screen that, uh, I built for project two. Uh, and that let me update the value per share and see that, uh, and see what it meant for position size under the same rules. After earnings, I wanted to test, uh, faster growth. Uh, marketplace volume was up a hundred and thirty-five percent, including, uh, Chiavi, uh, the acquisition of Chiavi, uh, while revenue rose eighty-four percent, uh, and gross take rate, uh, fell from five point two to three point nine percent.
 
-[Clarification: “Lower-margin” here refers to a lower gross take rate. As discussed below, the disclosures do not establish Connect's product-level profit margin.]
+I wanted to give the volume growth credit while leaving room for Figure to earn less on each dollar of it, uh, because of the shift towards a, uh, lower margin, higher volume product line, which was Figure Connect, and naturally had lower, lower take rates. Uh, but it was growing a lot, and it was... They were projecting to be kinda like their new flagship product in terms of volume growth.
 
-I asked whether we could estimate a starting growth rate from the actual loan volumes, and that's why I used a log fit on the HELOC volume history. That trend helped set the starting rate, but I still had to decide how much weight to give it and where growth would settle by year five.
+Uh, I asked whether we could estimate, uh, a starting growth rate from the actual loan volumes, and that's why I used a log fit, uh, on the HELOC, uh, volume history. Uh, and that trend helped set that starting rate, but I still had to decide how much weight to give it and where the growth, uh, would settle by, uh, year five.
 
-I'm going to switch over to AI evidence. I wanted to know whether Connect was Figure's least profitable business and whether its growth would leave Figure with less cash per dollar of volume. I gave Purdue the product take rates and the reported margins and asked how much of that claim the figures supported.
+Um, so I'm gonna switch over here to AI evidence. Uh, open these up. Uh, I wanted to know whether Connect was Figure's least profitable business, um, and whether its growth will leave Figure with less cash per dollar of volume. Uh, I gave Perdue the product, uh, take rates, uh, and the reported margins and asked how much of that claim, uh, the Figure supported.
 
-Both API attempts returned a 400 error, so I used the manual option and saved the exact prompt and answer. The model agreed that a greater share of loans earning a lower take rate could pull down the average. It also picked up on a limitation in the evidence I supplied: the margins covered the whole company. I went back to Figure's product table to see what I could establish for Connect.
+And both AP- both API attempts returned a foreign error, so I used the manual option, uh, and saved the exact prompt and answer. The model agreed that a greater share of loans earning a lower take rate could pull down the average. It al- it also picked up a lim- on a, up on a limitation and evidence that I supplied, uh, and that the margins covered the whole company.
 
-The most useful comparison in Figure's disclosures was between two routes for the same type of loan. In Q3, HELOCs through Connect generated 3.4 cents of gross take per dollar of volume, compared with 6 cents for HELOCs outside Connect. If a greater share of HELOC volume goes through the lower-rate channel, that puts downward pressure on the blended rate.
+And so I went back, uh, to Figure's product table to see what I could establish for, uh, Connect. Go back to.
 
-I marked the answer “Qualify.” The app checks the quoted text against the excerpts I gave it. When I reviewed the numbers, I could use the product take rates for the revenue forecast, but the company-wide margins left open what it costs Figure to originate, service, and fund those loans. I also had enough to see why the blended rate could fall, with room to test different points within management's guidance.
+Yes. So the most useful comparison, uh, in Figure's disclosures was between two routes for the, uh, same type of loan. In Q3, HELOCs through Connect generated, generated three point four cents of gross take rate per dollar volume compared, uh, with six cents for HELOCs outside of Connect. And if a greater share of HELOC volume goes through the cheaper channel, that puts downward pressure on the blended rate.
 
-Let's go to the five-year model. I estimated the gross take one product at a time. For HELOCs through Connect, I started at 3.15%, the midpoint of its near-term range, and applied that to the projected Connect volume. I can change that rate on its own and see what it does to the valuation.
+Uh, and so I marked the answer qualify, uh, the app checks, uh, the quoted text, uh, against the excerpts that I gave it. Uh, and when I reviewed the numbers, I could use the product take rates for the revenue forecast. Uh, but the company-wide margins left kinda open, uh, what it costs Figure to, uh, originate, um, service, uh, and fund those loans.
 
-In the November case I selected, Figure can earn less per dollar of volume and still clear the committee's return and entry price tests. That gives me a reason to keep researching it. I'd hold off on approving the app for allocation decisions until we have a better handle on how much of the growth turns into cash and what a buyer would pay for the business in five years.
+I also had to, um... I also had enough to see why the blended rate could fall, uh, with room to, to test different points inside or within management's guidance.
+
+All right, let's go to the five-year model.
+
+Okay. And then here I wanna talk about that. So I estimated, uh, the gross take, uh, on, uh, one product at a time. So for Helox through Connect, I started at three point one five percent, which was the midpoint, um, near kind of the n- the, uh, the midpoint, uh, for its near term out range. Uh, and then apply that to the projected connect volume.
+
+Uh, and I can change that rate on its own, uh, and see what it does to, um, the valuation. In the November case, uh, I selected figure can earn less per dollar of volume and still clear the committee's return and entry price tests. And that gives me a reason to just kinda keep, keep researching it. And I'd hold off on approving the app for allocation decisions until we have a better handle on how much of the growth turns into cash and what a buyer would pay for that business, uh, in five years.

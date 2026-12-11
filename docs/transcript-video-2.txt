@@ -1,77 +1,97 @@
-Capstone Video 2 — Technical walkthrough and locked input test
-Alex Belanger
+# Meeting with Alex Belanger — Recording 2
 
-Transcript edited for readability. Bracketed notes identify corrections or clarify the test evidence.
+**[00:00:00]**
 
-[00:00:00]
-I used Codex to help write the app, test the app, check calculations, and draft documentation. I used Purdue GenAI Studio to review my claim about take rates and profit. All the analysis and decisions are mine. This is an educational project, and nothing here is investment advice.
+Uh, so quick dis-, uh, I guess disclaimer, I use Codex to help, uh, write the app, test the app, check calculations, draft some documentation. Um, I use the Purdue GenI- GenAI Studio to review my claim about take rates and profit, but all the analysis and decisions are mine. This is an educational project, and nothing here is investment advice.
 
-[00:00:25]
-The quickest way to check the results is to start here in the README. It shows how to create a fresh Python environment, install the packages, and start Streamlit. Then open the link. October comes up first, with a base value of $11.85. For the updated case, choose November and then Five-year model.
+**[00:00:25]**
 
-[00:00:45]
-You can reproduce both dates and open the saved Purdue review without an API key. Let's check October. The October page runs the DCF from Project 1 inside the portfolio layout from Project 2. The valuation gives us three scenarios. The screen combines these values with the closing price and the share count to apply this committee's rules.
+The quickest way to check results is here at starting the ReadMe, shows you how do you, uh, shows you how to create a fresh, uh, Python environment, install packages, uh, start Streamlit, uh, and then it'll open up, uh, the link. Uh, October will come up first, uh, with the base value of eleven eighty-five. Uh, but for the updated case, choose November and then the five-year model.
 
-[00:01:14]
-Each replay has its own set of inputs. The October case keeps the earlier information so you can see what the committee could have known at that time. Then we'll jump over to the five-year model.
+**[00:00:45]**
 
-[00:01:39]
-The updated model uses the November 16 close, the November 6 share count to calculate market cap, and the earnings release and filing available by that close. The Earnings tab links to the release, the filing, and the product slides. I started with the midpoint of Q4 guidance, about $6.45 billion in quarterly volume.
+Uh, you can reproduce both dates, uh, and open the save Purdue review without, uh, an API key. So we'll go check, uh, October real fast. Uh, so the October page runs the DCF from Project One inside the portfolio layout from Project Two. The valuation gives us three scenarios. Uh, the screening combines these values, uh, with the closing price and the share count to apply, um, this committee's rules.
 
-[00:02:09]
-Multiplying that by four gives me a $25.8 billion annual run rate, which I split across the products. In the growth forecast, I fit a trend to five quarters of data for each HELOC line. Taking the log of volume lets the slope measure growth in percentage terms, and the year-one estimate gives equal weight to the annualized trend and the mature rate in log terms.
+**[00:01:14]**
 
-[00:02:42]
-Growth slows to 7.5% by year five. I use that rate from the start for the acquired lines, like Kiavi, where the history is much shorter. Going back to November, for a short-term check I used the earlier quarters to predict Q3.
+And then jumping over to, uh, back over here, uh, each replay, uh, has its own set of inputs. The October case keeps the earlier information, so you can see what the committee could, could have known at that time. Uh, and then we'll jump over here to the five-year model.
 
-[00:03:11]
-The HELOC Connect estimate missed by 8.7%, compared with 24.3% if I'd just carried forward the previous quarter unchanged.
+**[00:01:39]**
 
-[00:03:27]
-The five-year path in this table reaches about $84.5 billion of annual volume. To turn that volume into gross take, I multiply each product's volume by its own take rate and add the results.
+Um, and the updated model uses the November 16th close, the, the November 6th, uh, share count to calculate market cap, and then the earnings release and filing available by that close. Uh, the earnings tab links to the release, the filing, and the product, uh, slides. Um, yeah. Uh, and so I started with the midpoint of Q4 guidance, which is about 6.45 billion in quarterly volume.
 
-[00:03:51]
-In the exit valuation code, the exit function estimates gross take over the twelve months leading up to the exit date. To get sales, I add the annualized gap between Q3 gross take and reported revenue. I value the equity at 4.50 times those sales and divide by the diluted share count.
+**[00:02:09]**
 
-[00:04:22]
-That gives me about $53.27 per share at exit. Going from $24.36 to that exit over five years works out to about 16% a year. Discounting the exit at 10% gives me a present value of $33.08.
+Multiplying that by four gives me 25.8 billion in annual run rate, which I split across, uh, the, uh, the different products. I'm gonna switch over to growth forecast here. Um, and so I fit a trend to five quarters of data for each HELOC line. Taking the log of volume lets the slope measure growth in percentage terms, and the year one estimate gives equal weight to the annualized trend and the mature rate in log terms.
 
-[Correction: The entry price shown in the app and used to calculate the 16.0% return is $25.36.]
+**[00:02:42]**
 
-[00:04:44]
-Applying the margin of safety takes another 10% off, putting the entry ceiling at $29.77. For sizing, I pass in the discounted value of the slower-growth case with the lower exit multiple. It's about $2.93 a share, implying a loss of 88.5% against our entry.
+Growth slows to seven and a half percent by year five, and I use that rate from the start for the acquired lines, uh, like Keyavi, uh, where just the history is much shorter, obviously. Um, I'm gonna jump back here. Uh, November. Um, so for, for short, short-term check, I use the earlier quarters to predict Q3.
 
-[00:05:14]
-I divide the portfolio's 1% loss budget by that loss rate and compare the result with the issuer cap. The loss budget is tight here, and it puts the usable weight at 1.13% of the portfolio. I'm going to jump over to the prediction.
+**[00:03:11]**
 
-[00:05:40]
-I tested the take rate because the forecast relies on HELOC Connect for much of the growth. I wrote my prediction by myself first. I thought the lower take rate would bring the annualized return down to about 13% and the position limit down to about 1%.
+The Heloc Connec-Connect estimate missed by eight point seven percent compared with twenty-four point three percent if I would've just carried forward the previous quarter, uh, unchanged. Um, and then I will scroll down.
 
-[00:06:04]
-I still expected it to clear both entry checks, so my decision would be to consider a position after evidence review.
+**[00:03:27]**
 
-[00:06:23]
-I'll replay the same change. I'm taking the Connect rate from 3.15% to 2.90%, which is the low end of the near-term range. The change applies to the base and stress cases. Volume, the other take rates, and the exit multiples all stay the same.
+Actually, I think you can see that. Okay. Uh, the five-year path in this table reaches about eighty-four and, eighty-four and a half billion of annual volume. Uh, and to turn that volume to gross take rate, uh, or gross take, uh, I multiply each product's volume by it-its own take rate, uh, and then just add, uh, the results.
 
-[00:06:57]
-The return drops from 16% to 14.7%, which is less than half the drop I predicted. HELOC Connect makes up just over three-quarters of the volume in year five. Cutting its rate takes about $162 million out of the sales used to value the exit.
+**[00:03:51]**
 
-[00:07:34]
-Volume itself grows at the same pace. The return still clears 10% and the entry ceiling of $28.12 is still above the $25.36 price, so I'd make the same decision about the stock. I'm jumping over to validation. I expected a bigger move in the position limit, so the actual cap slipped from 1.13% to 1.12%.
+And then I'm gonna jump over here to exit valuation. So the exit function estimates gross take over the twelve months leading up to the ex-exit, uh, date. And to get sales, I add the annualized gap between Q3 gross take and reported revenue. And I value the equity at four and a half times those sales and divide by the diluted, uh, share count.
 
-[Clarification: The exact caps fell from about 1.1304% to 1.1258%. The current usable weights are 1.13% and 1.12%, respectively.]
+**[00:04:22]**
 
-[00:08:00]
-The original display rounded both to 1.13%, which would put the changed case just over the 1% loss budget.
+Okay. Uh, jumping to the, uh, five-year exit valuation, uh, that gives me about a fifty-three point twenty-seven per share, uh, at exit, going from twenty-four point three six. Uh, to that exit over five years works out to about sixteen percent a year. Discounting the exit at s- at ten percent gives me a present value of thirty-three point oh eight.
 
-[00:08:21]
-The app now shows the calculated cap and rounds down in increments of one-hundredth of a percentage point. That's why the usable weight here is 1.12%.
+**[00:04:44]**
 
-[00:08:35]
-The first attempt at this test stopped before the forecast ran. The app converted 2.90% to a decimal and it ended up a fraction below the minimum, so it got rejected and we fixed that. The later change was to how the screen rounds a valid position limit.
+Um, and applying the margin of safety takes another ten percent off, uh, putting the entry ceiling at twenty-nine point seventy-seven. Uh, and then I'm gonna jump over to screen here. Uh, for sizing, I pass in the, uh, discounted value of the slower growth case with the lower exit multiple. It's about two ninety-three a share, implying a loss of eighty-eight and a half percent, uh, of our entry.
 
-[00:08:59]
-In Independent validation, I tested the handoff by giving the sizing function a downside valuation above the base value. It rejected the inputs before producing a weight. If the stock loses half its value and it makes up [2% of] the portfolio, the loss to the portfolio should be 1%.
+**[00:05:14]**
 
-[00:09:21]
-The sizing function gave that result. On the evidence side, changing one of Purdue's quotes made the citation check fail. A fresh Python environment reproduced both replays and the lower take-rate case. That gives the reviewer a way to check the results against the ones I've shown. I'd use the app to compare scenarios and keep allocation approval deferred until we have more evidence for the five-year growth path.
+Uh, and so I divide the portfolio's one percent loss budget by that loss rate and compare the result with the issuer cap. Um, jump back over here. Uh, and the loss budget is pretty tight here, uh, and it puts the usable weight at one point one three percent, um, of the portfolio. I'm gonna jump over here to prediction.
+
+**[00:05:40]**
+
+Um, and so I tested the take rate because the forecast relies on HELOC Connect for much of the growth. I wrote my prediction, um, you know, by myself first, and I thought the lower take rate would bring the annualized return down to about thirteen percent of the position limit. Um, uh, or the annualized return down to thirteen percent, the position limit down to about one percent.
+
+**[00:06:04]**
+
+Uh, I still expected it to clear both entries though. Uh, so my decis- my decision would be to consider a position, uh, after evidence, uh, review.
+
+**[00:06:23]**
+
+Okay. Uh, I'll replay kind of the same change here, and I'm, I'm taking the connect con, uh, connect rate from three point one five percent to two point nine percent, which is the low end of the near term range. Uh, the change applies to the base and the stress case. Uh, the volume, other take rates, and exit multiples, uh, all stay the same, uh, where they are.
+
+**[00:06:57]**
+
+Uh, and so, um, the return, uh, comes down from 16%, um, to... I reckon. Yeah. So the return drops from sixteen percent to fourteen point seven percent, which is less than half the drop that I predicted. Uh, HELOC Connect, uh, makes up just over three-quarters of the volume in year five. Uh, and cutting its, uh, rate takes about a hundred and sixty-two million dollars out of sales used to value the exit.
+
+**[00:07:34]**
+
+Uh, and while volume itself grows at the same pace, the return still clears ten percent and the, and, and the entry ceiling of twenty-eight twelve is still above the twenty-five thirty-six price. Uh, and so I'd make the same decision, um, about the stock. Jumping over here to validation. I also expected a bigger move in the position limit, so the actual cap slipped from one point one three percent to one point one two percent.
+
+**[00:08:00]**
+
+The original display rounded both to one point one three percent, which, uh, would put the change, uh, just over, uh, which would put, would put the change case just over the one percent loss budget.
+
+**[00:08:15]**
+
+And then, whoops.
+
+**[00:08:21]**
+
+Uh, and so the app, uh, now shows the calculated cap and rounds down in increments of one-hundredth of a percentage point, and that's why the usable weight here, uh, is one point one two, uh, percent.
+
+**[00:08:35]**
+
+All right, coming back over here. Uh, the first attempt, uh, at this test stopped before the forecast ran. Uh, the app converted two point nine percent to a decimal, uh, ended up, uh, uh, a fraction below the minimum and got rejected, and so we fixed that. Uh, and, uh, the later change was, uh, to how the screen rounds a, a valid, uh, position limit.
+
+**[00:08:59]**
+
+So I'm gonna scroll down here to independent... Yeah, there we go. Uh, independent validation. So I tested the handoff by giving the sizing function a downside valuation above the base value. Uh, it rejected the inputs before producing a weight, and if the stock loses half of its value, uh, and it makes in the portfolio, the loss of the portfolio should be one percent.
+
+**[00:09:21]**
+
+Uh, and the sizing function gave that result. And on the evidence side, changing one of Perdue's quotes, uh, made the citation, um, just check fail. Uh, a fresh Python environment reproduced both replays in the lower take rate case. Uh, that gives the reviewer a way to check the results against the ones that I've shown, and I'd use the app to compare scenarios and keep allocation approval deferred until we have a more evidence, uh, for the five-year growth path.
