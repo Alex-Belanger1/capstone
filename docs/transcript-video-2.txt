@@ -2,7 +2,7 @@
 
 **[00:00:00]**
 
-Uh, so quick dis-, uh, I guess disclaimer, I use Codex to help, uh, write the app, test the app, check calculations, draft some documentation. Um, I use the Purdue GenI- GenAI Studio to review my claim about take rates and profit, but all the analysis and decisions are mine. This is an educational project, and nothing here is investment advice.
+Uh, so quick dis-, uh, I guess disclaimer, I use Codex to help, uh, write the app, test the app, check calculations, draft some documentation. Um, I use the Purdue GenAI Studio to review my claim about take rates and profit, but all the analysis and decisions are mine. This is an educational project, and nothing here is investment advice.
 
 **[00:00:25]**
 
@@ -10,7 +10,7 @@ The quickest way to check results is here at starting the ReadMe, shows you how 
 
 **[00:00:45]**
 
-Uh, you can reproduce both dates, uh, and open the save Purdue review without, uh, an API key. So we'll go check, uh, October real fast. Uh, so the October page runs the DCF from Project One inside the portfolio layout from Project Two. The valuation gives us three scenarios. Uh, the screening combines these values, uh, with the closing price and the share count to apply, um, this committee's rules.
+Uh, you can reproduce both dates, uh, and open the saved Purdue review without, uh, an API key. So we'll go check, uh, October real fast. Uh, so the October page runs the DCF from Project One inside the portfolio layout from Project Two. The valuation gives us three scenarios. Uh, the screening combines these values, uh, with the closing price and the share count to apply, um, this committee's rules.
 
 **[00:01:14]**
 
@@ -26,11 +26,11 @@ Multiplying that by four gives me 25.8 billion in annual run rate, which I split
 
 **[00:02:42]**
 
-Growth slows to seven and a half percent by year five, and I use that rate from the start for the acquired lines, uh, like Keyavi, uh, where just the history is much shorter, obviously. Um, I'm gonna jump back here. Uh, November. Um, so for, for short, short-term check, I use the earlier quarters to predict Q3.
+Growth slows to seven and a half percent by year five, and I use that rate from the start for the acquired lines, uh, like Kiavi, uh, where just the history is much shorter, obviously. Um, I'm gonna jump back here. Uh, November. Um, so for, for short, short-term check, I use the earlier quarters to predict Q3.
 
 **[00:03:11]**
 
-The Heloc Connec-Connect estimate missed by eight point seven percent compared with twenty-four point three percent if I would've just carried forward the previous quarter, uh, unchanged. Um, and then I will scroll down.
+The HELOC Connec-Connect estimate missed by eight point seven percent compared with twenty-four point three percent if I would've just carried forward the previous quarter, uh, unchanged. Um, and then I will scroll down.
 
 **[00:03:27]**
 
@@ -43,6 +43,8 @@ And then I'm gonna jump over here to exit valuation. So the exit function estima
 **[00:04:22]**
 
 Okay. Uh, jumping to the, uh, five-year exit valuation, uh, that gives me about a fifty-three point twenty-seven per share, uh, at exit, going from twenty-four point three six. Uh, to that exit over five years works out to about sixteen percent a year. Discounting the exit at s- at ten percent gives me a present value of thirty-three point oh eight.
+
+[Correction: The November 16 entry price used in the app to calculate the 16.0% annualized return is $25.36.]
 
 **[00:04:44]**
 
@@ -58,7 +60,7 @@ Um, and so I tested the take rate because the forecast relies on HELOC Connect f
 
 **[00:06:04]**
 
-Uh, I still expected it to clear both entries though. Uh, so my decis- my decision would be to consider a position, uh, after evidence, uh, review.
+Uh, I still expected it to clear both entry checks though. Uh, so my decis- my decision would be to consider a position, uh, after evidence, uh, review.
 
 **[00:06:23]**
 
@@ -71,6 +73,8 @@ Uh, and so, um, the return, uh, comes down from 16%, um, to... I reckon. Yeah. S
 **[00:07:34]**
 
 Uh, and while volume itself grows at the same pace, the return still clears ten percent and the, and, and the entry ceiling of twenty-eight twelve is still above the twenty-five thirty-six price. Uh, and so I'd make the same decision, um, about the stock. Jumping over here to validation. I also expected a bigger move in the position limit, so the actual cap slipped from one point one three percent to one point one two percent.
+
+[Clarification: The exact caps were 1.1304% and 1.1258%, respectively. The current app displays usable weights of 1.13% and 1.12%.]
 
 **[00:08:00]**
 
@@ -90,8 +94,8 @@ All right, coming back over here. Uh, the first attempt, uh, at this test stoppe
 
 **[00:08:59]**
 
-So I'm gonna scroll down here to independent... Yeah, there we go. Uh, independent validation. So I tested the handoff by giving the sizing function a downside valuation above the base value. Uh, it rejected the inputs before producing a weight, and if the stock loses half of its value, uh, and it makes in the portfolio, the loss of the portfolio should be one percent.
+So I'm gonna scroll down here to independent... Yeah, there we go. Uh, independent validation. So I tested the handoff by giving the sizing function a downside valuation above the base value. Uh, it rejected the inputs before producing a weight, and if the stock loses half of its value, uh, and it makes up [2% of] the portfolio, the loss of the portfolio should be one percent.
 
 **[00:09:21]**
 
-Uh, and the sizing function gave that result. And on the evidence side, changing one of Perdue's quotes, uh, made the citation, um, just check fail. Uh, a fresh Python environment reproduced both replays in the lower take rate case. Uh, that gives the reviewer a way to check the results against the ones that I've shown, and I'd use the app to compare scenarios and keep allocation approval deferred until we have a more evidence, uh, for the five-year growth path.
+Uh, and the sizing function gave that result. And on the evidence side, changing one of Purdue's quotes, uh, made the citation, um, just check fail. Uh, a fresh Python environment reproduced both replays and the lower take-rate case. Uh, that gives the reviewer a way to check the results against the ones that I've shown, and I'd use the app to compare scenarios and keep allocation approval deferred until we have a more evidence, uh, for the five-year growth path.

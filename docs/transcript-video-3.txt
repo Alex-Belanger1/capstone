@@ -2,7 +2,7 @@
 
 **[00:00:00]**
 
-A quick disclaimer, I use Codex to help build and test the app, check figures, draft write-ups. I use Produce Gen- and Gen AI Studio to challenge an, uh, an assumption, uh, about figures econom-- uh, product economics. Um, uh, but all the analysis and decision are mine. This is an educational project, and nothing here is investment, uh, advice. Um, so Figure closed at $25.36 on, uh, November 16th, 2026, and at that price I'd consider a small position once you've, uh, reviewed the evidence.
+A quick disclaimer, I use Codex to help build and test the app, check figures, draft write-ups. I use Purdue GenAI Studio to challenge an, uh, an assumption, uh, about Figure's econom-- uh, product economics. Um, uh, but all the analysis and decision are mine. This is an educational project, and nothing here is investment, uh, advice. Um, so Figure closed at $25.36 on, uh, November 16th, 2026, and at that price I'd consider a small position once you've, uh, reviewed the evidence.
 
 **[00:00:41]**
 
@@ -10,7 +10,7 @@ Our committee starts, uh, with no exposure, and we aim to hold for five years wi
 
 **[00:01:12]**
 
-Okay, I'm gonna go over to the earnings, uh, tab here. So I had Figure on the watchlist in October when the shares traded around twenty-seven dollars, uh, and my DCF estimate was under twelve. By November, the price, um, was lower, and we had a better view of what was growing. Uh, marketplace volume rose a hundred and thirty-five percent from a year earlier, including six hundred and seventy-seven million from Chiavi, uh, at an acquisition that they recently completed.
+Okay, I'm gonna go over to the earnings, uh, tab here. So I had Figure on the watchlist in October when the shares traded around twenty-seven dollars, uh, and my DCF estimate was under twelve. By November, the price, um, was lower, and we had a better view of what was growing. Uh, marketplace volume rose a hundred and thirty-five percent from a year earlier, including six hundred and seventy-seven million from Kiavi, uh, at an acquisition that they recently completed.
 
 **[00:01:43]**
 
@@ -22,7 +22,7 @@ Um, HELOC generated three point four cents, uh, of gross, uh, take rate. Um-
 
 **[00:02:11]**
 
-Yeah. Uh, they, they, uh, 3.4 cents of gross, uh, take rate, um, per dollar of Helix volume, uh, through Connect, uh, compared with six cents outside of it. Uh, the Connect channel is growing a lot faster, so, uh, a greater share of the volume earns, uh, the lower rate. Um, and whether the extra volume produces enough cash for shareholders depends on, uh, what those loans cost to originate service, uh, and fund.
+Yeah. Uh, they, they, uh, 3.4 cents of gross, uh, take, um, per dollar of HELOC volume, uh, through Connect, uh, compared with six cents outside of it. Uh, the Connect channel is growing a lot faster, so, uh, a greater share of the volume earns, uh, the lower rate. Um, and whether the extra volume produces enough cash for shareholders depends on, uh, what those loans cost to originate service, uh, and fund.
 
 **[00:02:41]**
 
@@ -32,9 +32,11 @@ Um, the disclosures give us the pricing difference, and I'd want the cost eviden
 
 It wasn't necessarily due to poor business performance, it was simply just a, uh, shift in, uh, product mix. Um, I'm gonna go back to the November model, um, here. Forecast table. Um, and so I use, uh, the midpoint of Q4 guidance as a starting point, which works out to twenty-five point eight, uh, billion, uh, in annual run rate.
 
+[Clarification: The shift in product mix can help explain the blended take-rate decline. The disclosures do not establish it as the sole cause.]
+
 **[00:03:35]**
 
-The recent Helix trend informs, uh, that early growth rates, um, uh, informs, you know, the ear- the early growth rate, and I slowed, uh, these rates as the business gets bigger. Uh, and that gets me to about eighty-four and a half billion of volume in year five. So much of that projected volume is through Connect, um, and falling short there would move, uh, the valuation even if, uh, the other lines hit their numbers.
+The recent HELOC trend informs, uh, that early growth rates, um, uh, informs, you know, the ear- the early growth rate, and I slowed, uh, these rates as the business gets bigger. Uh, and that gets me to about eighty-four and a half billion of volume in year five. So much of that projected volume is through Connect, um, and falling short there would move, uh, the valuation even if, uh, the other lines hit their numbers.
 
 **[00:04:04]**
 
@@ -42,11 +44,11 @@ Um-
 
 **[00:04:08]**
 
-Figures faster, um, here I'll scroll down a little bit. Uh, so it figures faster revenue growth than Upstarts made me consider a, a higher premium. Uh, to carry that premium five years forward, I need to see the extra loan growth, uh, just keep turning into cash and the growth, uh, still being higher than, than peers.
+Figure's faster, um, here I'll scroll down a little bit. Uh, so Figure's faster revenue growth than Upstart's made me consider a, a higher premium. Uh, to carry that premium five years forward, I need to see the extra loan growth, uh, just keep turning into cash and the growth, uh, still being higher than, than peers.
 
 **[00:04:29]**
 
-I settled on four and a half times, uh, sales for the selected case, which was above SoFi's four point oh eight times and below figures, figures own number, own November multiple. Uh, 'cause it's growing faster than SoFi, but would slow down to the growth compared to right now. So it seems, uh, like it would drop from the current, uh, multiple, but if they're growing faster than SoFi, it would be a little bit higher than SoFi's.
+I settled on four and a half times, uh, sales for the selected case, which was above SoFi's four point oh eight times and below Figure's, Figure's own number, own November multiple. Uh, 'cause it's growing faster than SoFi, but would slow down to the growth compared to right now. So it seems, uh, like it would drop from the current, uh, multiple, but if they're growing faster than SoFi, it would be a little bit higher than SoFi's.
 
 **[00:04:54]**
 
@@ -78,4 +80,4 @@ Uh, with the baseline inputs, we need about three point eight three times sales 
 
 **[00:07:39]**
 
-And I'd like the committee to keep the position at zero while I look for independent evidence, uh, that the growth can last and generate enough cash to justify the exit multiple. If the evidence supports that case, I'll come back with a starter position sized, uh, against the updated loss limit. Until then, I use the app to compare scenarios and defer approval or allocation, uh, decisions.
+And I'd like the committee to keep the position at zero while I look for independent evidence, uh, that the growth can last and generate enough cash to justify the exit multiple. If the evidence supports that case, I'll come back with a starter position sized, uh, against the updated loss limit. Until then, I use the app to compare scenarios and defer approval for allocation, uh, decisions.
