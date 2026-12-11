@@ -1,0 +1,29 @@
+Capstone Video 1 — Building with AI and checking the evidence
+Alex Belanger
+
+Transcript edited for readability. Bracketed notes clarify a substantive point in the recording.
+
+[00:00:00]
+Codex helped me build and test the app, check calculations, and draft write-ups. I used Purdue GenAI Studio to help challenge my interpretation of Figure's data. The analysis and decisions are mine. This is an educational project, and nothing here is investment advice.
+
+In October, I had to decide whether I'd ask a committee that didn't hold a position in Figure to start a position. For Project 1, my base value was $11.85 per share, and the stock closed at $27.13. I put it on a watchlist and saved the October run so I could revisit the decision after earnings.
+
+I'm going to switch over to November. I brought my Project 1 valuation into the portfolio screen I built for Project 2. That let me update the value per share and see what it meant for position size under the same rules. After earnings, I wanted to test faster growth. Marketplace volume was up 135%, including the Kiavi acquisition, while revenue rose 84% and the gross take rate fell from 5.2% to 3.9%.
+
+I wanted to give the volume growth credit while leaving room for Figure to earn less on each dollar of it because of the shift toward a lower-margin, higher-volume product line, Figure Connect. It had lower take rates, but it was growing a lot, and they were projecting it to be a new flagship product in terms of volume growth.
+
+[Clarification: “Lower-margin” here refers to a lower gross take rate. As discussed below, the disclosures do not establish Connect's product-level profit margin.]
+
+I asked whether we could estimate a starting growth rate from the actual loan volumes, and that's why I used a log fit on the HELOC volume history. That trend helped set the starting rate, but I still had to decide how much weight to give it and where growth would settle by year five.
+
+I'm going to switch over to AI evidence. I wanted to know whether Connect was Figure's least profitable business and whether its growth would leave Figure with less cash per dollar of volume. I gave Purdue the product take rates and the reported margins and asked how much of that claim the figures supported.
+
+Both API attempts returned a 400 error, so I used the manual option and saved the exact prompt and answer. The model agreed that a greater share of loans earning a lower take rate could pull down the average. It also picked up on a limitation in the evidence I supplied: the margins covered the whole company. I went back to Figure's product table to see what I could establish for Connect.
+
+The most useful comparison in Figure's disclosures was between two routes for the same type of loan. In Q3, HELOCs through Connect generated 3.4 cents of gross take per dollar of volume, compared with 6 cents for HELOCs outside Connect. If a greater share of HELOC volume goes through the lower-rate channel, that puts downward pressure on the blended rate.
+
+I marked the answer “Qualify.” The app checks the quoted text against the excerpts I gave it. When I reviewed the numbers, I could use the product take rates for the revenue forecast, but the company-wide margins left open what it costs Figure to originate, service, and fund those loans. I also had enough to see why the blended rate could fall, with room to test different points within management's guidance.
+
+Let's go to the five-year model. I estimated the gross take one product at a time. For HELOCs through Connect, I started at 3.15%, the midpoint of its near-term range, and applied that to the projected Connect volume. I can change that rate on its own and see what it does to the valuation.
+
+In the November case I selected, Figure can earn less per dollar of volume and still clear the committee's return and entry price tests. That gives me a reason to keep researching it. I'd hold off on approving the app for allocation decisions until we have a better handle on how much of the growth turns into cash and what a buyer would pay for the business in five years.

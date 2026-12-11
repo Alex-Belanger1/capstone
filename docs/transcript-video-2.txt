@@ -1,0 +1,77 @@
+Capstone Video 2 — Technical walkthrough and locked input test
+Alex Belanger
+
+Transcript edited for readability. Bracketed notes identify corrections or clarify the test evidence.
+
+[00:00:00]
+I used Codex to help write the app, test the app, check calculations, and draft documentation. I used Purdue GenAI Studio to review my claim about take rates and profit. All the analysis and decisions are mine. This is an educational project, and nothing here is investment advice.
+
+[00:00:25]
+The quickest way to check the results is to start here in the README. It shows how to create a fresh Python environment, install the packages, and start Streamlit. Then open the link. October comes up first, with a base value of $11.85. For the updated case, choose November and then Five-year model.
+
+[00:00:45]
+You can reproduce both dates and open the saved Purdue review without an API key. Let's check October. The October page runs the DCF from Project 1 inside the portfolio layout from Project 2. The valuation gives us three scenarios. The screen combines these values with the closing price and the share count to apply this committee's rules.
+
+[00:01:14]
+Each replay has its own set of inputs. The October case keeps the earlier information so you can see what the committee could have known at that time. Then we'll jump over to the five-year model.
+
+[00:01:39]
+The updated model uses the November 16 close, the November 6 share count to calculate market cap, and the earnings release and filing available by that close. The Earnings tab links to the release, the filing, and the product slides. I started with the midpoint of Q4 guidance, about $6.45 billion in quarterly volume.
+
+[00:02:09]
+Multiplying that by four gives me a $25.8 billion annual run rate, which I split across the products. In the growth forecast, I fit a trend to five quarters of data for each HELOC line. Taking the log of volume lets the slope measure growth in percentage terms, and the year-one estimate gives equal weight to the annualized trend and the mature rate in log terms.
+
+[00:02:42]
+Growth slows to 7.5% by year five. I use that rate from the start for the acquired lines, like Kiavi, where the history is much shorter. Going back to November, for a short-term check I used the earlier quarters to predict Q3.
+
+[00:03:11]
+The HELOC Connect estimate missed by 8.7%, compared with 24.3% if I'd just carried forward the previous quarter unchanged.
+
+[00:03:27]
+The five-year path in this table reaches about $84.5 billion of annual volume. To turn that volume into gross take, I multiply each product's volume by its own take rate and add the results.
+
+[00:03:51]
+In the exit valuation code, the exit function estimates gross take over the twelve months leading up to the exit date. To get sales, I add the annualized gap between Q3 gross take and reported revenue. I value the equity at 4.50 times those sales and divide by the diluted share count.
+
+[00:04:22]
+That gives me about $53.27 per share at exit. Going from $24.36 to that exit over five years works out to about 16% a year. Discounting the exit at 10% gives me a present value of $33.08.
+
+[Correction: The entry price shown in the app and used to calculate the 16.0% return is $25.36.]
+
+[00:04:44]
+Applying the margin of safety takes another 10% off, putting the entry ceiling at $29.77. For sizing, I pass in the discounted value of the slower-growth case with the lower exit multiple. It's about $2.93 a share, implying a loss of 88.5% against our entry.
+
+[00:05:14]
+I divide the portfolio's 1% loss budget by that loss rate and compare the result with the issuer cap. The loss budget is tight here, and it puts the usable weight at 1.13% of the portfolio. I'm going to jump over to the prediction.
+
+[00:05:40]
+I tested the take rate because the forecast relies on HELOC Connect for much of the growth. I wrote my prediction by myself first. I thought the lower take rate would bring the annualized return down to about 13% and the position limit down to about 1%.
+
+[00:06:04]
+I still expected it to clear both entry checks, so my decision would be to consider a position after evidence review.
+
+[00:06:23]
+I'll replay the same change. I'm taking the Connect rate from 3.15% to 2.90%, which is the low end of the near-term range. The change applies to the base and stress cases. Volume, the other take rates, and the exit multiples all stay the same.
+
+[00:06:57]
+The return drops from 16% to 14.7%, which is less than half the drop I predicted. HELOC Connect makes up just over three-quarters of the volume in year five. Cutting its rate takes about $162 million out of the sales used to value the exit.
+
+[00:07:34]
+Volume itself grows at the same pace. The return still clears 10% and the entry ceiling of $28.12 is still above the $25.36 price, so I'd make the same decision about the stock. I'm jumping over to validation. I expected a bigger move in the position limit, so the actual cap slipped from 1.13% to 1.12%.
+
+[Clarification: The exact caps fell from about 1.1304% to 1.1258%. The current usable weights are 1.13% and 1.12%, respectively.]
+
+[00:08:00]
+The original display rounded both to 1.13%, which would put the changed case just over the 1% loss budget.
+
+[00:08:21]
+The app now shows the calculated cap and rounds down in increments of one-hundredth of a percentage point. That's why the usable weight here is 1.12%.
+
+[00:08:35]
+The first attempt at this test stopped before the forecast ran. The app converted 2.90% to a decimal and it ended up a fraction below the minimum, so it got rejected and we fixed that. The later change was to how the screen rounds a valid position limit.
+
+[00:08:59]
+In Independent validation, I tested the handoff by giving the sizing function a downside valuation above the base value. It rejected the inputs before producing a weight. If the stock loses half its value and it makes up [2% of] the portfolio, the loss to the portfolio should be 1%.
+
+[00:09:21]
+The sizing function gave that result. On the evidence side, changing one of Purdue's quotes made the citation check fail. A fresh Python environment reproduced both replays and the lower take-rate case. That gives the reviewer a way to check the results against the ones I've shown. I'd use the app to compare scenarios and keep allocation approval deferred until we have more evidence for the five-year growth path.

@@ -1,0 +1,60 @@
+Capstone Video 3 — Investment committee presentation
+Alex Belanger
+
+Transcript edited for readability. The bracketed note clarifies the strength of the evidence on the change in take rate.
+
+[00:00:00]
+I used Codex to help build and test the app, check figures, and draft write-ups. I used Purdue GenAI Studio to challenge an assumption about Figure's product economics. All the analysis and decisions are mine. This is an educational project, and nothing here is investment advice. Figure closed at $25.36 on November 16, 2026. At that price, I'd consider a small position once we've reviewed the evidence.
+
+[00:00:41]
+Our committee starts with no exposure, and we aim to hold for five years with a planned minimum of one. The case on screen implies a 16% annualized return and a position limit of 1.13% of the portfolio. I'd keep the position at zero for now and defer approval of the app for allocation decisions.
+
+[00:01:12]
+I'm going to the Earnings tab. I had Figure on the watchlist in October when the shares traded around $27 and my DCF estimate was under $12. By November, the price was lower and we had a better view of what was growing. Marketplace volume rose 135% from a year earlier, including $677 million from the Kiavi acquisition.
+
+[00:01:43]
+Revenue grew 84%, and the overall gross take rate fell from 5.2% to 3.9%. That was enough for me to revisit what I expected from volume growth and what Figure could earn from it. You can see the trade-off within home equity lines of credit.
+
+[00:02:11]
+Figure generated 3.4 cents of gross take per dollar of HELOC volume through Connect, compared with 6 cents outside of it. The Connect channel is growing a lot faster, so a greater share of the volume earns the lower rate. Whether the extra volume produces enough cash for shareholders depends on what those loans cost to originate, service, and fund.
+
+[00:02:41]
+The disclosures give us the pricing difference, and I'd want the cost evidence before allocating money on that basis. Since Connect is growing faster and has a lower take rate, it makes sense that the blended take rate had fallen.
+
+[00:03:06]
+It wasn't necessarily due to poor business performance. It was simply a shift in product mix. I'm going back to the forecast table in the November model. I use the midpoint of Q4 guidance as a starting point, which works out to a $25.8 billion annual run rate.
+
+[Clarification: A shift in product mix can contribute to the lower blended take rate. The disclosures do not establish that it was the sole cause.]
+
+[00:03:35]
+The recent HELOC trend informs the early growth rates, and I slowed these rates as the business gets bigger. That gets me to about $84.5 billion of volume in year five. So much of that projected volume is through Connect that falling short there would move the valuation even if the other lines hit their numbers.
+
+[00:04:08]
+Figure's faster revenue growth than Upstart's made me consider a higher premium. To carry that premium five years forward, I need to see the extra loan growth keep turning into cash and the growth still exceeding peers'.
+
+[00:04:29]
+I settled on 4.50 times sales for the selected case, which was above SoFi's 4.08 times and below Figure's own November multiple. Figure is growing faster than SoFi, but that growth would slow compared with right now. It seems like the multiple would drop from where it is now. If Figure is still growing faster than SoFi, its multiple would be a little higher than SoFi's.
+
+[00:04:54]
+With the diluted share count and no dividends, that gives me about $53 per share at exit. At 3.50 times sales, the exit falls to about $41 and the return is just above 10%. At 2.25 times sales, the exit is about $27 and the annualized return is roughly 1%. The committee requires at least a 10% annualized return and a price at least 10% below present value.
+
+[00:05:23]
+I discount the selected $53 exit at 10% to get about $33 per share as of November 16. The margin of safety brings the price I'd pay down to $29.77. In the 3.50 times case, I'd still make the required return.
+
+[00:05:47]
+The entry ceiling falls to $23.15. At $25.36, we'd have to pass on that case. At Figure's size, the single-stock cap is 2% of the portfolio. It goes to 4% for companies above $10 billion. In Figure's case, the portfolio loss budget is the tighter rule.
+
+[00:06:13]
+When I slow the growth and use the lower peer multiple, the discounted value is about $2.93 a share. Relative to our entry price, that's an 88.5% loss on the stock in that scenario. If everything else in the portfolio holds flat, a position of about 1.13% uses up the 1% loss budget.
+
+[00:06:33]
+Even if the evidence supports buying, I'd start below that ceiling.
+
+[00:06:49]
+At a Connect take rate of 2.90% instead of 3.15%, the annualized return falls to 14.7% and the usable position limit comes down to 1.12%. I'd still consider the stock at $25.36. The exit multiple matters more to that decision.
+
+[00:07:11]
+With the baseline inputs, we need about 3.83 times sales to meet both entry rules. I'd put the stock back on the watchlist if we couldn't defend that multiple or if the entry price rose above $29.77 in the selected case. I'd rerun the numbers if volumes came in weak or if funding or credit conditions deteriorated in a near-term earnings call.
+
+[00:07:39]
+I'd like the committee to keep the position at zero while I look for independent evidence that the growth can last and generate enough cash to justify the exit multiple. If the evidence supports that case, I'll come back with a starter position sized against the updated loss limit. Until then, I'd use the app to compare scenarios and defer approval for allocation decisions.
